@@ -2,6 +2,7 @@
   "name": "wechat-bridge",
   "version": "0.3.0",
   "private": true,
+  "license": "SEE LICENSE IN ../LICENSE",
   "type": "module",
   "description": "chiguo ↔ wechatbot (iLink Bot SDK) 桥接：被动消息回复 + HTTP 发送端点",
   "engines": {
